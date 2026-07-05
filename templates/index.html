@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Application Tracker</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <nav>
+    <h1>📋 Job Tracker</h1>
+    <div class="nav-links">
+      <a href="/" class="active">Applications</a>
+      <a href="/dashboard">Dashboard</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="card">
+      <h2>Add Application</h2>
+      <form id="add-form">
+        <div class="form-row">
+          <input type="text" id="company" placeholder="Company *" required>
+          <input type="text" id="role" placeholder="Role / Position *" required>
+        </div>
+        <div class="form-row">
+          <select id="status">
+            <option>Applied</option>
+            <option>Online Assessment</option>
+            <option>Interview</option>
+            <option>Offer</option>
+            <option>Rejected</option>
+          </select>
+          <input type="date" id="date_applied">
+          <input type="url" id="link" placeholder="Posting URL (optional)">
+        </div>
+        <textarea id="notes" placeholder="Notes (optional)" rows="2"></textarea>
+        <button type="submit">Add</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>My Applications <span id="count" class="badge"></span></h2>
+      <table id="apps-table">
+        <thead>
+          <tr>
+            <th>Company</th>
+            <th>Role</th>
+            <th>Status</th>
+            <th>Date Applied</th>
+            <th>Notes</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      <p id="empty-msg" class="muted" hidden>No applications yet — add your first one above.</p>
+    </section>
+  </main>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

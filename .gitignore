@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Database (local data shouldn't be committed)
+*.db
+instance/
+
+# Editor/OS
+.vscode/
+.idea/
+.DS_Store

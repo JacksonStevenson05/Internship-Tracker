@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Job Tracker</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <nav>
+    <h1>📋 Job Tracker</h1>
+    <div class="nav-links">
+      <a href="/">Applications</a>
+      <a href="/dashboard" class="active">Dashboard</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="stats-row">
+      <div class="card stat"><span id="stat-total">–</span><label>Total Applications</label></div>
+      <div class="card stat"><span id="stat-response">–</span><label>Response Rate</label></div>
+      <div class="card stat"><span id="stat-interviews">–</span><label>Interviews</label></div>
+      <div class="card stat"><span id="stat-offers">–</span><label>Offers</label></div>
+    </section>
+
+    <section class="charts-row">
+      <div class="card">
+        <h2>By Status</h2>
+        <canvas id="status-chart"></canvas>
+      </div>
+      <div class="card">
+        <h2>Applications per Week</h2>
+        <canvas id="week-chart"></canvas>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/js/dashboard.js"></script>
+</body>
+</html>
